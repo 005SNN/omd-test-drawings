@@ -1,6 +1,6 @@
 # Test drawings for DWG readers
 
-Small drawings made on purpose in **AutoCAD LT 2027 for Mac** from 2026-11-20 to 26 (sittings 1 to 9 and 11 to 14), each to hold one kind of thing a DWG reader must get right. Every coordinate was typed; nothing comes from a real job. Where a `.dxf` sits beside a `.dwg`, it is AutoCAD's own DXF of that drawing (ASCII, 16 decimal places), saved from the same session: a witness of what the DWG holds.
+Small drawings made on purpose in **AutoCAD LT 2027 for Mac** from 2026-11-20 to 28 (sittings 1 to 9 and 11 to 16), each to hold one kind of thing a DWG reader must get right. Every coordinate was typed; nothing comes from a real job. Where a `.dxf` sits beside a `.dwg`, it is AutoCAD's own DXF of that drawing (ASCII, 16 decimal places), saved from the same session: a witness of what the DWG holds.
 
 Released into the public domain under **CC0 1.0** (`LICENSE`): use them for anything, no attribution needed.
 
@@ -99,5 +99,6 @@ Released into the public domain under **CC0 1.0** (`LICENSE`): use them for anyt
 | `q3r/rq-{gradient,normals,H1,pl2darc,spluni,vpclip,lttext}-back-2018.dxf` | 2018 | Fourteenth sitting: AutoCAD LT 2027 re-saves of seven DXFs written by `omd-dwg-reader` (`25af6dfd`) from the drawings of those names here. |
 | `q3r/rq-table-{2018,2013}-asinsert-back-2018.dxf` | 2018 | Fourteenth sitting: AutoCAD LT 2027 re-saves of the DXFs `omd-dwg-reader` writes of `table-2018.dwg` and `table-2013.dwg` with the table as the INSERT of its `*T` block (`omd-dwg-reader#453`): written as an ACAD_TABLE without its cells, AutoCAD discards the same file. |
 | `mtmask`, `mtmaskoff`, `mtmasknc`, `mtframe`, `mtframenc` (`-2018`, `-2013` `.dwg`/`.dxf`) | 2018, 2013 | Fifteenth sitting (2026-11-28, AutoCAD LT 2027 for Mac): a plain MTEXT `NO MASK` (or `NO FRAME`) on layer `BG` and the same text `MASK` (or `FRAME`) on layer `0`, height 5, defined width 80, at 20,45, across uprights at x = 28, 50, 70, 90, 110, 158 and levels at y = 36, 38, 42.5, 47, 49. `mtmask`: a background mask in the drawing's background colour (`90` 3, `45` 1.5); AutoCAD hides x = 28 to 90 and y = 38, 42.5, 47 there and shows x = 110 and y = 36, 49. `mtmaskoff`: the mask switched off again (`90` 2). `mtframe`: the text frame on (`90` 16). Columns are Mac LT's default, Dynamic, in these three; `mtmasknc` and `mtframenc` are `mtmask` and `mtframe` with no columns (`MTEXTCOLUMN` 0), so their 2018 DXFs hold no embedded object (`101`). |
+| `gradient`, `mzinshatvp`, `vpclip`, `vpfrz`, `vptwist`, `pl2dfit`, `pl2dspl`, `fields`, `xclipblk`, `normals` (`-2010` `.dwg`/`.dxf`) | 2010 | Sixteenth sitting (2026-11-28, AutoCAD LT 2027 for Mac): down-saves to DWG and DXF 2010 of ten drawings here (their `-2018.dwg`), each opened and saved in one session, with `ISAVEPERCENT` 0 and no edit, so each DWG is a full save (omd-dwg-reader's LT run 16). |
 
 `SHA256SUMS` lists every file's sha256.

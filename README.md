@@ -1,6 +1,6 @@
 # Test drawings for DWG readers
 
-Small drawings made on purpose in **AutoCAD LT 2027 for Mac** from 2026-11-20 to 28 (sittings 1 to 9 and 11 to 18), each to hold one kind of thing a DWG reader must get right. Every coordinate was typed; nothing comes from a real job. Where a `.dxf` sits beside a `.dwg`, it is AutoCAD's own DXF of that drawing (ASCII, 16 decimal places), saved from the same session: a witness of what the DWG holds.
+Small drawings made on purpose in **AutoCAD LT 2027 for Mac** from 2026-11-20 to 28 (sittings 1 to 9, 11 to 18 and 20), each to hold one kind of thing a DWG reader must get right. Every coordinate was typed; nothing comes from a real job. Where a `.dxf` sits beside a `.dwg`, it is AutoCAD's own DXF of that drawing (ASCII, 16 decimal places), saved from the same session: a witness of what the DWG holds.
 
 Released into the public domain under **CC0 1.0** (`LICENSE`): use them for anything, no attribution needed.
 
@@ -102,5 +102,6 @@ Released into the public domain under **CC0 1.0** (`LICENSE`): use them for anyt
 | `gradient`, `mzinshatvp`, `vpclip`, `vpfrz`, `vptwist`, `pl2dfit`, `pl2dspl`, `fields`, `xclipblk`, `normals` (`-2010` `.dwg`/`.dxf`) | 2010 | Sixteenth sitting (2026-11-28, AutoCAD LT 2027 for Mac): down-saves to DWG and DXF 2010 of ten drawings here (their `-2018.dwg`), each opened and saved in one session, with `ISAVEPERCENT` 0 and no edit, so each DWG is a full save (omd-dwg-reader's LT run 16). |
 | `xclipnest`, `xclipps` (`-2018`, `-2013` `.dwg`/`.dxf`) | 2018, 2013 | Seventeenth sitting (2026-11-28, AutoCAD LT 2027 for Mac): `xclipblk`'s block `XB` clipped by `XCLIP` away from model space: an INSERT clipped to `40,115`–`120,145` and then put, with its clip, into a block `XN` that model space inserts (`xclipnest`); an INSERT on `Layout1`'s paper at `20,20` clipped to `60,35`–`140,65` (`xclipps`). Each beside an unclipped INSERT of `XB` in model space (omd-dwg-reader's LT run 17). |
 | `ldrspl2`, `xclipbase` (`-2018`, `-2013` `.dwg`/`.dxf`) | 2018, 2013 | Eighteenth sitting (2026-11-28, AutoCAD LT 2027 for Mac): five spline LEADERs, each with an MTEXT, four in pens of their own (colour 7, linetype DASHED, lineweight 0.13) of 3 and 2 vertices ending right and left (hook directions 0 and 1), one in ByLayer pens (`ldrspl2`); two blocks made by `-BLOCK` with a base point away from the origin (stored as 0, the figures moved to it), each inserted on `Layout1`'s paper at that point, one clipped by `XCLIP` to a rectangle typed as a four-point polygon, one to a two-point rectangle (`xclipbase`) (omd-dwg-reader's LT run 18). |
+| `hatchanno` (`-2018`, `-2013` `.dwg`/`.dxf`) | 2018, 2013 | Twentieth sitting (2026-11-29, AutoCAD LT 2027 for Mac): two annotative HATCHes in two rectangles, one of the ANSI31 pattern and one SOLID, each with its one context at the current scale 1:1 (omd-dwg-reader's LT run 20). |
 
 `SHA256SUMS` lists every file's sha256.
